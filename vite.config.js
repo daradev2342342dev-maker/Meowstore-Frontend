@@ -37,7 +37,7 @@ export default defineConfig(({ mode }) => {
     VITE_SUPABASE_ANON_KEY: env.VITE_SUPABASE_ANON_KEY?.trim() || '',
   };
 
-  if (process.env.VERCEL === '1') {
+  if (process.env.VERCEL === '1' || process.env.RENDER === 'true') {
     if (!publicUrl(settings.VITE_API_URL)) {
       console.warn('Invalid VITE_API_URL. Using the MEOW STORE Render API.');
       settings.VITE_API_URL = defaultApi;
@@ -50,7 +50,13 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react()],
-    build: { reportCompressedSize: false, rollupOptions: { maxParallelFileOps: 32 } },
+    build: {
+      reportCompressedSize: false,
+      rollupOptions: {
+        maxParallelFileOps: 32,
+        output: { manualChunks: { supabase: ['@supabase/supabase-js'] } },
+      },
+    },
     define: Object.fromEntries(Object.entries(settings).map(([name, value]) =>
       ['import.meta.env.' + name, JSON.stringify(value)])),
     server: {
