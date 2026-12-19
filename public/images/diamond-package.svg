@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="pearl" cx=".68" cy=".73" r=".8">
+      <stop stop-color="#fff"/>
+      <stop offset=".52" stop-color="#fbfbfb"/>
+      <stop offset=".94" stop-color="#e3e3e3"/>
+      <stop offset="1" stop-color="#fafafa"/>
+    </radialGradient>
+    <linearGradient id="aqua" x2="0" y2="1">
+      <stop stop-color="#05fffe"/>
+      <stop offset="1" stop-color="#00d2e2"/>
+    </linearGradient>
+    <path id="shine" d="M80 126 29 72 61 84Z M61 84Q57 58 38 56Q50 52 63 51L80 57Q55 59 61 84Z"/>
+  </defs>
+  <circle cx="80" cy="80" r="77" fill="url(#pearl)" stroke="#eee" stroke-width="2"/>
+  <g stroke="#009caf" stroke-width="1.1" stroke-linejoin="round">
+    <path fill="url(#aqua)" d="M27 71 31 56Q80 16 129 56L133 71 80 124Z"/>
+    <path fill="#14f7fa" d="M27 71 61 84H99L133 71 80 124Z"/>
+    <path fill="#09ffff" d="M51 43Q80 29 109 43L110 51Q80 62 50 51Z"/>
+    <path fill="none" d="M27 71Q60 40 99 84L80 124 61 84Q100 40 133 71M31 56Q55 49 61 84M129 56Q105 49 99 84M80 84V124"/>
+  </g>
+  <g fill="#fff" opacity=".9">
+    <use href="#shine" transform="translate(0 -1)"/>
+    <use href="#shine" transform="translate(160 -1) scale(-1 1)"/>
+    <path d="M74 85H86Q80 87 80 105Q80 87 74 85M51 44 52 50 65 54 50 51Z"/>
+  </g>
+  <path d="M29 72 61 85 80 123 99 85 131 72 80 123Z" fill="#0beff5" stroke="#00acbe" stroke-width="1"/>
+</svg>

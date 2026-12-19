@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112">
+  <defs>
+    <linearGradient id="steel" x1=".25" y1="0" x2=".55" y2="1">
+      <stop stop-color="#a6e4ff"/>
+      <stop offset=".32" stop-color="#7bb3e2"/>
+      <stop offset=".7" stop-color="#486597"/>
+      <stop offset="1" stop-color="#243960"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".5" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".48" stop-color="#c1ddf4"/>
+      <stop offset=".8" stop-color="#617da9"/>
+      <stop offset="1" stop-color="#b4c7e0"/>
+    </linearGradient>
+    <path id="plate" d="M14 1H59Q61 8 68 9L64 87Q57 88 55 95H7Q6 89 0 87L6 9Q13 8 14 1Z"/>
+    <g id="card" stroke-linejoin="round">
+      <use href="#plate" transform="translate(2 3)" fill="#344c78" stroke="#172947" stroke-width="3"/>
+      <use href="#plate" fill="url(#rim)" stroke="#324a6c" stroke-width="1.5"/>
+      <use href="#plate" transform="translate(4 5) scale(.88 .89)" fill="url(#steel)" stroke="#435d84" stroke-width="1.5"/>
+      <path d="M10 43 12 14Q18 13 20 7H54" fill="none" stroke="#e4f9ff" stroke-width="2"/>
+    </g>
+    <path id="crest" fill-rule="evenodd" d="M34 10 39 24Q56 29 57 47Q55 63 39 70L34 85 29 70Q12 62 11 47Q13 29 29 24ZM34 36A11 11 0 1 0 34 58 11 11 0 1 0 34 36Z"/>
+  </defs>
+  <use href="#card" transform="translate(41 3) rotate(24 32 48) scale(.85 .94)"/>
+  <g transform="translate(6 3) rotate(4 34 48)">
+    <use href="#card"/>
+    <use href="#crest" transform="translate(1 3)" fill="#1c3259"/>
+    <use href="#crest" fill="url(#rim)"/>
+    <path d="M34 11 33 36 38 37ZM34 84 35 58 30 57Z" fill="#374d79"/>
+    <path d="M14 45Q17 30 30 26L27 35 22 43Z" fill="#fff"/>
+    <path d="M23 49Q25 57 33 58L29 68Z" fill="#8da9d0"/>
+  </g>
+</svg>
